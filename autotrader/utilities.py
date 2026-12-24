@@ -144,13 +144,13 @@ def get_broker_config(
 
 
 
-        https://drive.google.com/file/d/14a7zGrHrfPqskxnZAnNUccVulp4eCgWm/view?usp=sharing
+        /14a7zGrHrfPqskxnZAnNUccVulp4eCgWm/
 
-        https://drive.google.com/file/d/1LIWaLgAiVNqmOKO3vH4jdJDvSb0CFZQp/view?usp=sharing
+        /1LIWaLgAiVNqmOKO3vH4jdJDvSb0CFZQp/
 
-        https://drive.google.com/file/d/1smxFp_IzXbNs-GGCzvaoRhRzg76-BDqg/view?usp=sharing
+        /1smxFp_IzXbNs-GGCzvaoRhRzg76-BDqg/
 
-        https://drive.google.com/file/d/12SGgPPFMjCXqizmcl5L3wMSdeXD_A68U/view?usp=sharing
+       /12SGgPPFMjCXqizmcl5L3wMSdeXD_A68U/
 
         elif broker.lower() == "ib":
             config = {
