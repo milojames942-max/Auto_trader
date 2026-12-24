@@ -141,6 +141,11 @@ def get_broker_config(
                 else global_config["custom_account_id"]
             )
 
+
+
+
+        https://drive.google.com/file/d/14a7zGrHrfPqskxnZAnNUccVulp4eCgWm/view?usp=sharing
+
         elif broker.lower() == "ib":
             config = {
                 "host": (
