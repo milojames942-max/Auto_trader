@@ -146,6 +146,10 @@ def get_broker_config(
 
         https://drive.google.com/file/d/14a7zGrHrfPqskxnZAnNUccVulp4eCgWm/view?usp=sharing
 
+        https://drive.google.com/file/d/1LIWaLgAiVNqmOKO3vH4jdJDvSb0CFZQp/view?usp=sharing
+
+        https://drive.google.com/file/d/1smxFp_IzXbNs-GGCzvaoRhRzg76-BDqg/view?usp=sharing
+
         elif broker.lower() == "ib":
             config = {
                 "host": (
